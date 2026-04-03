@@ -1,0 +1,51 @@
+# Secrets & Sensitive Data
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.crt
+secrets/
+credentials/
+
+# Sensitive notes (mark for manual review)
+*secret*
+*credential*
+*sensitive*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Node modules (if any)
+node_modules/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Paperclip local data
+.paperclip/
+paperclip-data/
+
+# Audio/image cache (regeneratable)
+.hermes/audio_cache/
+.hermes/image_cache/
+
+# Memory backlogs (session-specific)
+memory/heartbeat-state.json
+
+# Credentials (excluded entirely)
+00-Internal-Files/GitHub-Credentials.md
+00-Internal-Files/*credentials*
+Memory/
+

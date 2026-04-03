@@ -1,0 +1,16 @@
+# SkillForge robots.txt
+
+User-agent: *
+Allow: /
+
+# Disallow admin and private routes
+Disallow: /admin/
+Disallow: /api/
+Disallow: /dashboard/private/
+Disallow: /api/v1/
+
+# Sitemap
+Sitemap: https://skillforge.io/sitemap.xml
+
+# Crawl-delay (optional, be nice)
+Crawl-delay: 1

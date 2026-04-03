@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dogechain Ecosystem Dashboard</title>
+  <style>
+    :root {
+      --purple: #9b5de5;
+      --purple-dark: #7b3ec5;
+      --gold: #f5a623;
+      --gold-dark: #d4890f;
+      --bg-dark: #0f0f1a;
+      --bg-card: #1a1a2e;
+      --text-primary: #ffffff;
+      --text-secondary: #a0a0b0;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg-dark);
+      color: var(--text-primary);
+      min-height: 100vh;
+      background-image:
+        radial-gradient(ellipse at 20% 0%, rgba(155, 93, 229, 0.15) 0%, transparent 50%),
+        radial-gradient(ellipse at 80% 100%, rgba(245, 166, 35, 0.1) 0%, transparent 50%);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 24px 0;
+      border-bottom: 1px solid rgba(155, 93, 229, 0.2);
+      margin-bottom: 32px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-icon {
+      width: 48px;
+      height: 48px;
+      background: linear-gradient(135deg, var(--purple), var(--gold));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .logo-text {
+      font-size: 24px;
+      font-weight: 700;
+      background: linear-gradient(90deg, var(--purple), var(--gold));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .header-nav {
+      display: flex;
+      gap: 24px;
+    }
+
+    .header-nav a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .header-nav a:hover {
+      color: var(--purple);
+    }
+
+    /* Grid Layout */
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+    }
+
+    /* Card Base */
+    .card {
+      background: var(--bg-card);
+      border-radius: 16px;
+      padding: 24px;
+      border: 1px solid rgba(155, 93, 229, 0.15);
+    }
+
+    .card-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    /* Token Stats */
+    .token-stats {
+      grid-column: span 8;
+    }
+
+    .tokens-container {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .token-card {
+      background: rgba(155, 93, 229, 0.08);
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid rgba(155, 93, 229, 0.2);
+    }
+
+    .token-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .token-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .token-icon.wdoge {
+      background: linear-gradient(135deg, var(--gold), var(--gold-dark));
+      color: #000;
+    }
+
+    .token-icon.omnom {
+      background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+      color: #fff;
+    }
+
+    .token-name {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .token-symbol {
+      font-size: 12px;
+      color: var(--text-secondary);
+    }
+
+    .token-price {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .token-change {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .token-change.positive {
+      color: #4ade80;
+    }
+
+    .token-change.negative {
+      color: #f87171;
+    }
+
+    .token-stats-row {
+      display: flex;
+      gap: 24px;
+      margin-top: 16px;
+    }
+
+    .token-stat {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .token-stat-label {
+      font-size: 11px;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .token-stat-value {
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    /* Treasury */
+    .treasury {
+      grid-column: span 4;
+    }
+
+    .treasury-value {
+      font-size: 32px;
+      font-weight: 700;
+      background: linear-gradient(90deg, var(--gold), var(--purple));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+
+    .treasury-label {
+      color: var(--text-secondary);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .treasury-breakdown {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .treasury-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px;
+      background: rgba(155, 93, 229, 0.05);
+      border-radius: 8px;
+    }
+
+    .treasury-item-label {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+
+    .treasury-item-value {
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    /* Quick Swap */
+    .quick-swap {
+      grid-column: span 6;
+    }
+
+    .swap-box {
+      background: linear-gradient(135deg, rgba(155, 93, 229, 0.15), rgba(245, 166, 35, 0.1));
+      border-radius: 12px;
+      padding: 20px;
+      border: 1px solid rgba(155, 93, 229, 0.2);
+    }
+
+    .swap-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .swap-input-group {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .swap-label {
+      font-size: 11px;
+      color: var(--text-secondary);
+      text-transform: uppercase;
+    }
+
+    .swap-input {
+      background: var(--bg-dark);
+      border: 1px solid rgba(155, 93, 229, 0.3);
+      border-radius: 8px;
+      padding: 12px;
+      color: var(--text-primary);
+      font-size: 18px;
+      font-weight: 600;
+      width: 100%;
+    }
+
+    .swap-input:focus {
+      outline: none;
+      border-color: var(--purple);
+    }
+
+    .swap-token {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 16px;
+      background: var(--bg-card);
+      border-radius: 8px;
+      border: 1px solid rgba(155, 93, 229, 0.2);
+    }
+
+    .swap-token-icon {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      background: var(--purple);
+    }
+
+    .swap-token-name {
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .swap-arrow {
+      display: flex;
+      justify-content: center;
+      margin: 8px 0;
+    }
+
+    .swap-arrow svg {
+      width: 20px;
+      height: 20px;
+      color: var(--purple);
+    }
+
+    .swap-button {
+      width: 100%;
+      padding: 14px;
+      background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+      border: none;
+      border-radius: 10px;
+      color: white;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .swap-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(155, 93, 229, 0.4);
+    }
+
+    /* Community Links */
+    .community {
+      grid-column: span 6;
+    }
+
+    .community-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .community-link {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px;
+      background: rgba(155, 93, 229, 0.08);
+      border-radius: 10px;
+      border: 1px solid rgba(155, 93, 229, 0.15);
+      text-decoration: none;
+      color: var(--text-primary);
+      transition: all 0.2s;
+    }
+
+    .community-link:hover {
+      background: rgba(155, 93, 229, 0.15);
+      border-color: var(--purple);
+      transform: translateY(-2px);
+    }
+
+    .community-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+
+    .community-icon.twitter { background: #1da1f2; }
+    .community-icon.discord { background: #5865f2; }
+    .community-icon.telegram { background: #0088cc; }
+    .community-icon.reddit { background: #ff4500; }
+    .community-icon.github { background: #333; }
+    .community-icon.medium { background: #00ab6c; }
+
+    .community-name {
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 32px 0;
+      margin-top: 32px;
+      border-top: 1px solid rgba(155, 93, 229, 0.15);
+      color: var(--text-secondary);
+      font-size: 13px;
+    }
+
+    @media (max-width: 900px) {
+      .dashboard-grid {
+        grid-template-columns: 1fr;
+      }
+      .token-stats, .treasury, .quick-swap, .community {
+        grid-column: span 1;
+      }
+      .tokens-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-icon">D</div>
+        <span class="logo-text">Dogechain</span>
+      </div>
+      <nav class="header-nav">
+        <a href="#">Dashboard</a>
+        <a href="#">Swap</a>
+        <a href="#">Stake</a>
+        <a href="#">Bridge</a>
+      </nav>
+    </header>
+
+    <main class="dashboard-grid">
+      <!-- Token Stats -->
+      <section class="card token-stats">
+        <h2 class="card-title">Token Statistics</h2>
+        <div class="tokens-container">
+          <div class="token-card">
+            <div class="token-header">
+              <div class="token-icon wdoge">wD</div>
+              <div>
+                <div class="token-name">Wrapped DOGE</div>
+                <div class="token-symbol">wDOGE</div>
+              </div>
+            </div>
+            <div class="token-price">$0.1245</div>
+            <div class="token-change positive">+5.23% (24h)</div>
+            <div class="token-stats-row">
+              <div class="token-stat">
+                <span class="token-stat-label">Market Cap</span>
+                <span class="token-stat-value">$1.82B</span>
+              </div>
+              <div class="token-stat">
+                <span class="token-stat-label">Volume (24h)</span>
+                <span class="token-stat-value">$245M</span>
+              </div>
+              <div class="token-stat">
+                <span class="token-stat-label">Holders</span>
+                <span class="token-stat-value">128K</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="token-card">
+            <div class="token-header">
+              <div class="token-icon omnom">OM</div>
+              <div>
+                <div class="token-name">Omnom</div>
+                <div class="token-symbol">OMNOM</div>
+              </div>
+            </div>
+            <div class="token-price">$2.847</div>
+            <div class="token-change positive">+12.45% (24h)</div>
+            <div class="token-stats-row">
+              <div class="token-stat">
+                <span class="token-stat-label">Market Cap</span>
+                <span class="token-stat-value">$284M</span>
+              </div>
+              <div class="token-stat">
+                <span class="token-stat-label">Volume (24h)</span>
+                <span class="token-stat-value">$18M</span>
+              </div>
+              <div class="token-stat">
+                <span class="token-stat-label">Holders</span>
+                <span class="token-stat-value">42K</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Treasury -->
+      <section class="card treasury">
+        <h2 class="card-title">Treasury</h2>
+        <div class="treasury-value">$12,450,000</div>
+        <div class="treasury-label">Total Treasury Value</div>
+        <div class="treasury-breakdown">
+          <div class="treasury-item">
+            <span class="treasury-item-label">wDOGE Holdings</span>
+            <span class="treasury-item-value" style="color: var(--gold);">$8.2M</span>
+          </div>
+          <div class="treasury-item">
+            <span class="treasury-item-label">OMNOM Holdings</span>
+            <span class="treasury-item-value" style="color: var(--purple);">$2.8M</span>
+          </div>
+          <div class="treasury-item">
+            <span class="treasury-item-label">Stablecoins</span>
+            <span class="treasury-item-value" style="color: #4ade80;">$950K</span>
+          </div>
+          <div class="treasury-item">
+            <span class="treasury-item-label">Other Assets</span>
+            <span class="treasury-item-value" style="color: var(--text-secondary);">$500K</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Swap -->
+      <section class="card quick-swap">
+        <h2 class="card-title">Quick Swap</h2>
+        <div class="swap-box">
+          <div class="swap-row">
+            <div class="swap-input-group">
+              <span class="swap-label">From</span>
+              <input type="text" class="swap-input" value="100" placeholder="0.0">
+            </div>
+            <div class="swap-token">
+              <div class="swap-token-icon" style="background: var(--gold);"></div>
+              <span class="swap-token-name">DOGE</span>
+            </div>
+          </div>
+          <div class="swap-arrow">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 5v14M5 12l7 7 7-7"/>
+            </svg>
+          </div>
+          <div class="swap-row">
+            <div class="swap-input-group">
+              <span class="swap-label">To</span>
+              <input type="text" class="swap-input" value="803.21" placeholder="0.0">
+            </div>
+            <div class="swap-token">
+              <div class="swap-token-icon" style="background: var(--purple);"></div>
+              <span class="swap-token-name">wDOGE</span>
+            </div>
+          </div>
+          <button class="swap-button">Swap Now</button>
+        </div>
+      </section>
+
+      <!-- Community Links -->
+      <section class="card community">
+        <h2 class="card-title">Community</h2>
+        <div class="community-grid">
+          <a href="#" class="community-link">
+            <div class="community-icon twitter">𝕏</div>
+            <span class="community-name">Twitter</span>
+          </a>
+          <a href="#" class="community-link">
+            <div class="community-icon discord">D</div>
+            <span class="community-name">Discord</span>
+          </a>
+          <a href="#" class="community-link">
+            <div class="community-icon telegram">✈</div>
+            <span class="community-name">Telegram</span>
+          </a>
+          <a href="#" class="community-link">
+            <div class="community-icon reddit">R</div>
+            <span class="community-name">Reddit</span>
+          </a>
+          <a href="#" class="community-link">
+            <div class="community-icon github">⌘</div>
+            <span class="community-name">GitHub</span>
+          </a>
+          <a href="#" class="community-link">
+            <div class="community-icon medium">M</div>
+            <span class="community-name">Medium</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Dogechain Ecosystem Dashboard • Powered by OmniSwap V2</p>
+    </footer>
+  </div>
+
+  <script>
+    // Swap button interaction
+    document.querySelector('.swap-button').addEventListener('click', function() {
+      const fromValue = document.querySelector('.swap-input').value;
+      if (fromValue && parseFloat(fromValue) > 0) {
+        this.textContent = 'Swapping...';
+        this.style.opacity = '0.7';
+        setTimeout(() => {
+          this.textContent = 'Swap Now';
+          this.style.opacity = '1';
+        }, 2000);
+      }
+    });
+
+    // Update swap preview on input
+    document.querySelector('.swap-input').addEventListener('input', function() {
+      const value = parseFloat(this.value) || 0;
+      const rate = 0.1245;
+      const toValue = (value * rate).toFixed(2);
+      document.querySelectorAll('.swap-input')[1].value = toValue;
+    });
+  </script>
+</body>
+</html>

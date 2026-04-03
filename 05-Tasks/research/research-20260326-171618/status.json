@@ -1,0 +1,9 @@
+{
+  "id": "research-20260326-171618",
+  "query": "Analyze the current state of Dogechain ecosystem Q1 2026 - projects, adoption, technical developments",
+  "created": "",
+  "status": "delegated",
+  "complexity": "L2",
+  "subagent_count": 3,
+  "subagents": ["subagent-1","subagent-2","subagent-3"]
+}

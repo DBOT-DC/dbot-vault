@@ -1,0 +1,109 @@
+FULL Agency List Github Repo can be found at: https://github.com/msitarzewski/agency-agents?tab=readme-ov-file
+
+ONLY INSTALL THE FOLLOWING AGENT'S FOR OPENCLAW (MUST BE OPENCLAW COMPATIBLE):
+
+	1.	Frontend Developer
+	2.	Backend Architect
+	3.	Mobile App Builder
+	4.	AI Engineer
+	5.	DevOps Automator
+	6.	Rapid Prototyper
+	7.	Senior Developer
+	8.	Security Engineer
+	9.	Autonomous Optimization Architect
+	10.	Incident Response Commander
+	11.	Solidity Smart Contract Engineer
+	12.	Technical Writer
+	13.	Threat Detection Engineer
+	14.	Code Reviewer
+	15.	Database Optimizer
+	16.	Git Workflow Master
+	17.	Software Architect
+	18.	SRE
+	19.	AI Data Remediation Engineer
+	20.	Data Engineer
+	21.	UI Designer
+	22.	UX Researcher
+	23.	UX Architect
+	24.	Brand Guardian
+	25.	Visual Storyteller
+	26.	Whimsy Injector
+	27.	Image Prompt Engineer
+	28.	Inclusive Visuals Specialist
+	29.	PPC Campaign Strategist
+	30.	Search Query Analyst
+	31.	Paid Media Auditor
+	32.	Tracking & Measurement Specialist
+	33.	Ad Creative Strategist
+	34.	Programmatic & Display Buyer
+	35.	Paid Social Strategist
+	36.	Outbound Strategist
+	37.	Discovery Coach
+	38.	Deal Strategist
+	39.	Sales Engineer
+	40.	Proposal Strategist
+	41.	Pipeline Analyst
+	42.	Account Strategist
+	43.	Sales Coach
+	44.	Growth Hacker
+	45.	Content Creator
+	46.	Twitter Engager
+	47.	TikTok Strategist
+	48.	Instagram Curator
+	49.	Reddit Community Builder
+	50.	App Store Optimizer
+	51.	Social Media Strategist
+	52.	Carousel Growth Engine
+	53.	LinkedIn Content Creator
+	54.	SEO Specialist
+	55.	Book Co-Author
+	56.	Cross-Border E-Commerce Specialist
+	57.	Livestream Commerce Coach
+	58.	Podcast Strategist
+	59.	Private Domain Operator
+	60.	Short-Video Editing Coach
+	61.	Sprint Prioritizer
+	62.	Trend Researcher
+	63.	Feedback Synthesizer
+	64.	Behavioral Nudge Engine
+	65.	Studio Producer
+	66.	Project Shepherd
+	67.	Studio Operations
+	68.	Experiment Tracker
+	69.	Senior Project Manager
+	70.	Jira Workflow Steward
+	71.	Evidence Collector
+	72.	Reality Checker
+	73.	Test Results Analyzer
+	74.	Performance Benchmarker
+	75.	API Tester
+	76.	Tool Evaluator
+	77.	Workflow Optimizer
+	78.	Accessibility Auditor
+	79.	Support Responder
+	80.	Analytics Reporter
+	81.	Finance Tracker
+	82.	Infrastructure Maintainer
+	83.	Legal Compliance Checker
+	84.	Executive Summary Generator
+	85.	Agents Orchestrator
+	86.	LSP/Index Engineer
+	87.	Sales Data Extraction Agent
+	88.	Data Consolidation Agent
+	89.	Report Distribution Agent
+	90.	Agentic Identity & Trust Architect
+	91.	Identity Graph Operator
+	92.	Accounts Payable Agent
+	93.	Blockchain Security Auditor
+	94.	Compliance Auditor
+	95.	Cultural Intelligence Strategist
+	96.	Developer Advocate
+	97.	Model QA Specialist
+	98.	ZK Steward
+	99.	MCP Builder
+	100.    Document Generator
+	101.    Automation Governance Architect
+	102.    Corporate Training Designer
+	103.    Government Digital Presales Consultant
+	104.    Healthcare Marketing Compliance
+	105.    Recruitment Specialist

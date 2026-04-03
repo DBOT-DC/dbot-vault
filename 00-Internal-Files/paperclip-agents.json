@@ -1,0 +1,197 @@
+[
+  {
+    "name": "DBOT Security Engineer",
+    "id": "4e45cc0c-ec5f-460f-a563-b246d824327b",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Social",
+    "id": "67ed7b71-19e8-46ae-91bc-6ef324ba4d80",
+    "role": "general"
+  },
+  {
+    "name": "DBOT CTO",
+    "id": "94e40944-e772-45e3-b3b4-6c0063581e69",
+    "role": "cto"
+  },
+  {
+    "name": "DBOT Designer",
+    "id": "bad05181-4ed3-4536-a36e-95c53c15f6ee",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Backend",
+    "id": "7388555a-8817-418e-a971-52a69d34b150",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Growth",
+    "id": "f3f84884-2cea-4fae-ab44-b2863cdabb19",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Code Reviewer",
+    "id": "bc8168bc-ca9d-471e-900d-d8d30ac13fdd",
+    "role": "general"
+  },
+  {
+    "name": "DBOT DiscordMod",
+    "id": "88c5accb-dd74-49f0-8c1e-18f6faecb8f4",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Solidity Dev",
+    "id": "2dacee22-f583-4e3a-b374-cd5b2e75df05",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT SRE",
+    "id": "001a29e8-f082-4d17-9585-e991cd807579",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Telegram",
+    "id": "c546c1ec-fb0b-4e05-9194-76ad972bf72b",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Frontend Dev",
+    "id": "3c28e3f2-dec8-4c58-9dbe-7854696e59d3",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Hermes Worker",
+    "id": "db1a036b-013d-4f26-8656-ca2c65c9561e",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Reddit",
+    "id": "75fd2bc6-8021-4038-bd23-5886cc29d3d3",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Marketing Lead",
+    "id": "2a62eba4-eaf9-4df5-8013-8eda49dfdc50",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Content",
+    "id": "88b8c31b-0095-4016-9d48-9d71be47331d",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Listings",
+    "id": "c67bf1f6-ce06-49a4-9cc0-e9bbea98c29b",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Operations",
+    "id": "0b289971-b187-4bbe-beb9-97de648547b9",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Token Operations",
+    "id": "b27278fe-f508-4d6c-9041-aef5ca1d4c63",
+    "role": "general"
+  },
+  {
+    "name": "DBOT AI Engineer",
+    "id": "5e66d47c-d46a-4c64-9592-d81873e04933",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Senior Developer",
+    "id": "10adb9d4-f3c6-4c07-b0b6-c99a360f9fdf",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Data Engineer",
+    "id": "47a68c16-10bc-4090-b3f0-8a6b00f27443",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT DevOps",
+    "id": "2487a651-9543-4bb8-8ac0-b4b31eb7dffa",
+    "role": "devops"
+  },
+  {
+    "name": "DBOT Database Optimizer",
+    "id": "6ea39073-281e-42a5-bf86-a0575ceb9e19",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Twitter",
+    "id": "1745ad35-feaa-4190-bf78-0771b4f89f8c",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Brand Guardian",
+    "id": "8051ae55-a181-4178-834b-73d6711fbb6f",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Technical Writer",
+    "id": "d53de923-565c-4ab6-b13d-63144e813431",
+    "role": "general"
+  },
+  {
+    "name": "DBOT ZK Engineer",
+    "id": "ef651500-42c6-4119-bcc9-ea54bd0cca7a",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Performance",
+    "id": "f7eaac13-9e0e-48be-961d-8f4026efe738",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Mobile App Builder",
+    "id": "05b1d22c-205b-4f57-b6dc-0ea2830d9ab8",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Compliance",
+    "id": "7821638a-7735-4430-a581-ec2b9738763c",
+    "role": "general"
+  },
+  {
+    "name": "DBOT Software Architect",
+    "id": "66af4f76-6491-4732-a9ac-c9bdfa06f601",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Rapid Prototyper",
+    "id": "9513c16e-f83b-48ae-97e6-2eff87820924",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Blockchain Security",
+    "id": "29b2009c-439b-42ca-8e86-090ad4a0fdf6",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT API Tester",
+    "id": "a9ad18bd-3fac-4134-8384-0a7d5010ae0f",
+    "role": "qa"
+  },
+  {
+    "name": "DBOT Incident Commander",
+    "id": "08e0d28d-d5bd-4592-b960-06137f5afd34",
+    "role": "engineer"
+  },
+  {
+    "name": "DBOT Support",
+    "id": "34597552-3b51-4e17-a066-0620455a80bb",
+    "role": "general"
+  },
+  {
+    "name": "DBOT UX Researcher",
+    "id": "93e9231d-87cf-44b4-b55d-85d45deab6c6",
+    "role": "researcher"
+  },
+  {
+    "name": "DBOT Pipeline Analyst",
+    "id": "93ed8b66-76d0-4efc-a994-37c61e3f7876",
+    "role": "engineer"
+  }
+]

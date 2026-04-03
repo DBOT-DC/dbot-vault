@@ -1,0 +1,14 @@
+{
+    "flags": {
+        "new-dashboard": {
+            "enabled": false,
+            "rollout_percentage": 10,
+            "description": "Enable new dashboard design"
+        },
+        "advanced-analytics": {
+            "enabled": true,
+            "rollout_percentage": 100,
+            "description": "Show advanced analytics tab"
+        }
+    }
+}

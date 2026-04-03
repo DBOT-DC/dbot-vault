@@ -1,0 +1,29 @@
+{
+  "agents": [
+    {
+      "id": "agent-1774456773247-w5algfkzs",
+      "name": "Test Dashboard Task",
+      "type": "test",
+      "team": "main",
+      "status": "complete",
+      "startedAt": "2026-03-25T16:39:33.247Z",
+      "startedAtLocal": "12:39:33 PM",
+      "duration": "00:00",
+      "pid": 63846,
+      "completedAt": "2026-03-25T16:39:33.438Z"
+    },
+    {
+      "id": "agent-1774456815026-ochop3sbd",
+      "name": "Dashboard Integration Test",
+      "type": "test",
+      "team": "main",
+      "status": "complete",
+      "startedAt": "2026-03-25T16:40:15.026Z",
+      "startedAtLocal": "12:40:15 PM",
+      "duration": "01:24",
+      "pid": 64297,
+      "completedAt": "2026-03-25T16:41:39.723Z"
+    }
+  ],
+  "lastUpdated": "2026-03-25T16:41:39.724Z"
+}

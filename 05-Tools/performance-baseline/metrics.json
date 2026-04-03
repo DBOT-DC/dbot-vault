@@ -1,0 +1,15 @@
+{
+    "baselines": {
+        "page_load_ms": 1200,
+        "build_time_ms": 45000,
+        "bundle_size_mb": 2.5
+    },
+    "history": [
+        {
+            "timestamp": "2026-03-28T12:00:00",
+            "page_load_ms": 1150,
+            "build_time_ms": 42000,
+            "bundle_size_mb": "2.3"
+        }
+    ]
+}

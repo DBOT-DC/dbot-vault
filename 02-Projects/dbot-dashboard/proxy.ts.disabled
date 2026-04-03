@@ -1,0 +1,21 @@
+import { NextResponse } from 'next/server';
+import type { NextRequest } from 'next/server';
+
+const PROTECTED_PATHS = ['/api/dashboard', '/api/workflow'];
+const AUTH_COOKIE = 'dbot_auth';
+const PASSWORD = process.env.DASHBOARD_PASSWORD || 'dbot2026';
+
+export async function proxy(request: NextRequest) {
+  const { pathname } = request.nextUrl;
+
+  const needsAuth = PROTECTED_PATHS.some(path => pathname.startsWith(path));
+  
+  if (needsAuth) {
+    const token = request.cookies.get(AUTH_COOKIE)?.value;
+    if (token !== PASSWORD) {
+      return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+    }
+  }
+
+  return NextResponse.next();
+}
